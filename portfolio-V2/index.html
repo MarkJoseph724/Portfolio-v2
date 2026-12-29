@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mark Joseph M. Belen — Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="certs.css">
+</head>
+<body>
+<div id="loader"><i></i></div>
+<div id="bar"></div>
+<div class="bg"><canvas id="net"></canvas><i class="orb o1"></i><i class="orb o2"></i><i class="orb o3"></i><i class="ring r1"></i><i class="ring r2"></i></div>
+<nav>
+  <a class="logo" href="#home">MARK BELEN</a>
+  <button id="burger" aria-label="Menu">☰</button>
+  <ul id="menu">
+    <li><a class="l" href="#home">Home</a></li><li><a class="l" href="#about">About</a></li><li><a class="l" href="#skills">Skills</a></li><li><a class="l" href="#projects">Projects</a></li><li><a class="l" href="#certs">Certifications</a></li><li><a class="l" href="#resume">Resume</a></li><li><a class="l" href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section id="home">
+  <div class="fade">
+    <span class="tag">Welcome to my portfolio</span>
+    <h1>Mark Joseph M. Belen</h1>
+    <div class="role"><b id="typed"></b></div>
+    <p style="color:var(--m);max-width:520px">I’m a 21-year-old second-year computer science student with a passion for graphic design. I thrive at the intersection of technology and creativity, bringing both problem-solving skills and visual innovation to every project.</p>
+    <div class="btns">
+      <a class="btn f" href="#projects">View Projects</a>
+      <a class="btn cvdl" href="#" download="Mark-Joseph-Belen-Resume.pdf">Download CV</a>
+      <a class="btn" href="#contact">Contact Me</a>
+    </div>
+  </div>
+  <div class="pic fade"><img src="images/profile.jpg" alt="Mark Joseph M. Belen" style="width:100%;height:100%;object-fit:cover;object-position:top"></div>
+</section>
+
+<section id="about">
+  <div class="rv"><span class="tag">About</span><h2>Crafting with purpose</h2>
+  <p class="sub">Where computer science meets graphic design.</p></div>
+  <div class="two">
+    <div class="glass rv">
+      <h3>Biography</h3>
+      <p style="color:var(--m);margin:10px 0 18px">I’m a 21-year-old second-year Computer Science student with a passion for graphic design. I thrive at the intersection of technology and creativity, bringing both problem-solving skills and visual innovation to every project.</p>
+      <div class="more" id="more"><p>I’m currently a second-year BS Computer Science student at AISAT College, building on my foundations in programming, algorithms, and problem-solving while applying them to graphic design work. Earlier, I trained in computer systems servicing and technical drafting, and gained real event experience in photography.</p></div>
+      <button class="btn s" id="rm" style="margin-top:14px">Read More</button>
+      <h3 style="margin-top:28px">Education</h3>
+      <div class="tl" style="margin-top:14px">
+        <div><small>2025 — PRESENT</small><h3>BS Computer Science</h3><p>AISAT College — second-year student.</p></div><div><small>2022 — 2024</small><h3>TVL-CSS / Technical Drafting</h3><p>GVBINHS – Senior High School.</p></div>
+      </div>
+    </div>
+    <div class="glass rv">
+      <h3 style="margin-bottom:16px">Experience</h3>
+      <div class="tl">
+        <div><small>2023 — 2024</small><h3>Event Staff – Photography</h3><p>Alamiras Graphic Design — organized and managed photography sessions, supported photographers with equipment setup and crowd coordination, and kept event workflow smooth.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="rv"><span class="tag">Skills</span><h2>What I do best</h2><p class="sub">A blend of technical know-how and creative thinking.</p></div>
+  <div class="grid"><div class="glass sk rv"><h3>Graphic Design</h3><ul class="ach"><li>Visual design & layout</li><li>Creative documentation</li></ul></div><div class="glass sk rv"><h3>Programming</h3><ul class="ach"><li>Programming fundamentals</li><li>Algorithms & problem-solving</li></ul></div><div class="glass sk rv"><h3>Computer Proficient</h3><ul class="ach"><li>Hardware setup & servicing</li><li>Troubleshooting & maintenance</li><li>Technical drafting</li></ul></div><div class="glass sk rv"><h3>Collaborative Communicator</h3><ul class="ach"><li>Teamwork & coordination</li><li>Clear communication</li></ul></div></div>
+</section>
+
+<section id="projects">
+  <div class="rv"><span class="tag">Projects</span><h2>Selected work</h2><p class="sub">Filter by type. Click any design to view it larger.</p></div>
+  <div class="filters rv">
+    <button class="btn s on" data-f="all">All</button><button class="btn s" data-f="poster">Posters</button><button class="btn s" data-f="collage">Collage</button><button class="btn s" data-f="print">Print</button>
+  </div>
+  <div class="grid" id="pg">
+    <article class="glass card dz rv" data-c="poster" style="cursor:zoom-in"><div class="thumb" style="padding:0;height:210px"><img src="images/designs/porsche-911-gt3-rs.jpg" alt="Porsche 911 GT3 RS" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></div><div class="cb"><h3>Porsche 911 GT3 RS</h3><div class="stack"><em>Poster</em><em>Graphic Design</em></div></div></article>
+    <article class="glass card dz rv" data-c="poster" style="cursor:zoom-in"><div class="thumb" style="padding:0;height:210px"><img src="images/designs/night-city-japan.jpg" alt="Night City — Japan" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></div><div class="cb"><h3>Night City — Japan</h3><div class="stack"><em>Poster</em><em>Graphic Design</em></div></div></article>
+    <article class="glass card dz rv" data-c="poster" style="cursor:zoom-in"><div class="thumb" style="padding:0;height:210px"><img src="images/designs/pixelated-kiss-joji.jpg" alt="Pixelated Kiss — Joji" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></div><div class="cb"><h3>Pixelated Kiss — Joji</h3><div class="stack"><em>Poster</em><em>Graphic Design</em></div></div></article>
+    <article class="glass card dz rv" data-c="poster" style="cursor:zoom-in"><div class="thumb" style="padding:0;height:210px"><img src="images/designs/tokyo-tower-japan.jpg" alt="Tokyo Tower — Japan" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></div><div class="cb"><h3>Tokyo Tower — Japan</h3><div class="stack"><em>Poster</em><em>Graphic Design</em></div></div></article>
+    <article class="glass card dz rv" data-c="poster" style="cursor:zoom-in"><div class="thumb" style="padding:0;height:210px"><img src="images/designs/asakusa-sensoji-temple.jpg" alt="Asakusa — Sensoji Temple" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></div><div class="cb"><h3>Asakusa — Sensoji Temple</h3><div class="stack"><em>Poster</em><em>Graphic Design</em></div></div></article>
+    <article class="glass card dz rv" data-c="collage" style="cursor:zoom-in"><div class="thumb" style="padding:0;height:210px"><img src="images/designs/we-deserve-better.jpg" alt="We Deserve Better" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></div><div class="cb"><h3>We Deserve Better</h3><div class="stack"><em>Collage</em><em>Graphic Design</em></div></div></article>
+    <article class="glass card dz rv" data-c="collage" style="cursor:zoom-in"><div class="thumb" style="padding:0;height:210px"><img src="images/designs/musashi-nakamoto.jpg" alt="Musashi Nakamoto" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></div><div class="cb"><h3>Musashi Nakamoto</h3><div class="stack"><em>Collage</em><em>Graphic Design</em></div></div></article>
+    <article class="glass card dz rv" data-c="print" style="cursor:zoom-in"><div class="thumb" style="padding:0;height:210px"><img src="images/designs/first-aid-basics.jpg" alt="First Aid — Basics" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></div><div class="cb"><h3>First Aid — Basics</h3><div class="stack"><em>Print</em><em>Graphic Design</em></div></div></article>
+    <article class="glass card dz rv" data-c="print" style="cursor:zoom-in"><div class="thumb" style="padding:0;height:210px"><img src="images/designs/first-aid-mnemonics.jpg" alt="First Aid — Mnemonics" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block"></div><div class="cb"><h3>First Aid — Mnemonics</h3><div class="stack"><em>Print</em><em>Graphic Design</em></div></div></article>
+  </div>
+  </section>
+
+<section id="certs">
+  <div class="rv"><span class="tag">Certifications</span><h2>Credentials &amp; training</h2><p class="sub">Certificates and recognitions that back up my skills.</p></div>
+  <div class="grid">
+    <article class="glass cert rv"><a class="cthumb" href="certificates/devops-aws.pdf" target="_blank" rel="noopener" data-cert="devops-aws" aria-label="View Fundamentals of DevOps On AWS certificate"><img src="certificates/devops-aws.jpg" alt="Fundamentals of DevOps On AWS certificate" loading="lazy"></a><div class="cb"><small>DECEMBER 2026</small><h3>Fundamentals of DevOps On AWS</h3><p>Simplilearn SkillUP (AWS course) — Certificate of Completion. Code: 11225033</p></div></article>
+    <article class="glass cert rv"><a class="cthumb" href="certificates/google-cloud-ai-dec.pdf" target="_blank" rel="noopener" data-cert="google-cloud-ai-dec" aria-label="View Innovating with Google Cloud AI certificate"><img src="certificates/google-cloud-ai-dec.jpg" alt="Innovating with Google Cloud AI certificate" loading="lazy"></a><div class="cb"><small>DECEMBER 2026</small><h3>Innovating with Google Cloud AI</h3><p>Simplilearn SkillUP (Google Cloud course) — Declaration of Completion. Code: 11205220</p></div></article>
+    <article class="glass cert rv"><a class="cthumb" href="certificates/ml-python.pdf" target="_blank" rel="noopener" data-cert="ml-python" aria-label="View Machine Learning Using Python certificate"><img src="certificates/ml-python.jpg" alt="Machine Learning Using Python certificate" loading="lazy"></a><div class="cb"><small>DECEMBER 2026</small><h3>Machine Learning Using Python</h3><p>Simplilearn SkillUP — Certificate of Completion. Code: 11202444</p></div></article>
+    <article class="glass cert rv"><a class="cthumb" href="certificates/openai-api.pdf" target="_blank" rel="noopener" data-cert="openai-api" aria-label="View OpenAI API Pathway certificate"><img src="certificates/openai-api.jpg" alt="OpenAI API Pathway certificate" loading="lazy"></a><div class="cb"><small>DECEMBER 2026</small><h3>OpenAI API Pathway</h3><p>OpenAI Academy — Credential ID: 204608470. Issued Dec 18, 2026; expires Jun 18, 2027.</p></div></article>
+    <article class="glass cert rv"><a class="cthumb" href="certificates/apply-ai-at-work.pdf" target="_blank" rel="noopener" data-cert="apply-ai-at-work" aria-label="View Apply AI at Work Pathway certificate"><img src="certificates/apply-ai-at-work.jpg" alt="Apply AI at Work Pathway certificate" loading="lazy"></a><div class="cb"><small>DECEMBER 2026</small><h3>Apply AI at Work Pathway</h3><p>OpenAI Academy — Credential ID: 204463330. Issued Dec 17, 2026; expires Jun 17, 2027.</p></div></article>
+    <article class="glass cert rv"><a class="cthumb" href="certificates/intro-ai.pdf" target="_blank" rel="noopener" data-cert="intro-ai" aria-label="View Introduction to Artificial Intelligence certificate"><img src="certificates/intro-ai.jpg" alt="Introduction to Artificial Intelligence certificate" loading="lazy"></a><div class="cb"><small>DECEMBER 2026</small><h3>Introduction to Artificial Intelligence</h3><p>Simplilearn SkillUP — Certificate of Completion. Code: 11116322</p></div></article>
+    <article class="glass cert rv"><a class="cthumb" href="certificates/copilot-prompt.pdf" target="_blank" rel="noopener" data-cert="copilot-prompt" aria-label="View Introduction to Prompt Engineering with GitHub Copilot certificate"><img src="certificates/copilot-prompt.jpg" alt="Introduction to Prompt Engineering with GitHub Copilot certificate" loading="lazy"></a><div class="cb"><small>NOVEMBER 2026</small><h3>Introduction to Prompt Engineering with GitHub Copilot</h3><p>Simplilearn SkillUP (Microsoft course) — Declaration of Completion. Code: 11070167</p></div></article>
+    <article class="glass cert rv"><a class="cthumb" href="certificates/databricks.pdf" target="_blank" rel="noopener" data-cert="databricks" aria-label="View Get Started with Databricks for Data Engineering certificate"><img src="certificates/databricks.jpg" alt="Get Started with Databricks for Data Engineering certificate" loading="lazy"></a><div class="cb"><small>NOVEMBER 2026</small><h3>Get Started with Databricks for Data Engineering</h3><p>Simplilearn SkillUP (Databricks course) — Declaration of Completion. Code: 11066125</p></div></article>
+    <article class="glass cert rv"><a class="cthumb" href="certificates/fundamentals-of-ai.pdf" target="_blank" rel="noopener" data-cert="fundamentals-of-ai" aria-label="View Fundamentals of Artificial Intelligence certificate"><img src="certificates/fundamentals-of-ai.jpg" alt="Fundamentals of Artificial Intelligence certificate" loading="lazy"></a><div class="cb"><small>NOVEMBER 2026</small><h3>Fundamentals of Artificial Intelligence</h3><p>TESDA Online Program — Certificate of Completion. Code: XIi0sWLfem</p></div></article><article class="glass cert rv"><a class="cthumb" href="certificates/developing-designs-ux.pdf" target="_blank" rel="noopener" data-cert="developing-designs-ux" aria-label="View Developing Designs for User Experience certificate"><img src="certificates/developing-designs-ux.jpg" alt="Developing Designs for User Experience certificate" loading="lazy"></a><div class="cb"><small>NOVEMBER 2026</small><h3>Developing Designs for User Experience</h3><p>TESDA Online Program — Certificate of Completion. Code: CpQRsJvpwv</p></div></article><article class="glass cert rv"><a class="cthumb" href="certificates/developing-designs-ui.pdf" target="_blank" rel="noopener" data-cert="developing-designs-ui" aria-label="View Developing Designs for User Interface certificate"><img src="certificates/developing-designs-ui.jpg" alt="Developing Designs for User Interface certificate" loading="lazy"></a><div class="cb"><small>NOVEMBER 2026</small><h3>Developing Designs for User Interface</h3><p>TESDA Online Program — Certificate of Completion. Code: epFw9USMZk</p></div></article>
+    <article class="glass cert rv"><a class="cthumb" href="certificates/google-cloud-ai.pdf" target="_blank" rel="noopener" data-cert="google-cloud-ai" aria-label="View Innovating with Google Cloud AI certificate"><img src="certificates/google-cloud-ai.jpg" alt="Innovating with Google Cloud AI certificate" loading="lazy"></a><div class="cb"><small>NOVEMBER 2026</small><h3>Innovating with Google Cloud AI</h3><p>Simplilearn SkillUP (Google Cloud course) — Declaration of Completion. Code: 11064726</p></div></article>
+    <article class="glass cert rv"><a class="cthumb" href="certificates/data-analytics.pdf" target="_blank" rel="noopener" data-cert="data-analytics" aria-label="View Introduction to Data Analytics certificate"><img src="certificates/data-analytics.jpg" alt="Introduction to Data Analytics certificate" loading="lazy"></a><div class="cb"><small>NOVEMBER 2026</small><h3>Introduction to Data Analytics</h3><p>Simplilearn SkillUP — Certificate of Completion. Code: 11065358</p></div></article>
+    <article class="glass cert rv"><a class="cthumb" href="certificates/cloud-computing.pdf" target="_blank" rel="noopener" data-cert="cloud-computing" aria-label="View Introduction to Cloud Computing certificate"><img src="certificates/cloud-computing.jpg" alt="Introduction to Cloud Computing certificate" loading="lazy"></a><div class="cb"><small>NOVEMBER 2026</small><h3>Introduction to Cloud Computing</h3><p>Simplilearn SkillUP — Certificate of Completion. Code: 11065161</p></div></article>
+  </div>
+</section>
+
+<section id="resume">
+  <div class="two rv" style="align-items:center;margin-bottom:40px">
+    <div><span class="tag">Resume</span><h2>Experience at a glance</h2><p class="sub">A one-page résumé you can read here or download as a PDF.</p>
+    <div class="btns" style="margin-top:0"><a class="btn s f cvopen" href="#">View Resume</a><a class="btn s cvdl" href="#" download="Mark-Joseph-Belen-Resume.pdf">Download PDF</a></div></div>
+    <div class="cvwrap"><div class="glass cvprev cvopen"><div class="cvmini" aria-label="Resume preview"></div><i class="shine"></i><span class="cvhint">🔍 Click to view</span></div><small>Hover to tilt · click to view</small></div>
+  </div>
+  <div class="two">
+    <div class="glass rv"><h3 style="margin-bottom:16px">Timeline</h3>
+      <div class="tl">
+        <div><small>2025 — PRESENT</small><h3>BS Computer Science</h3><p>AISAT College — second-year student.</p></div><div><small>2023 — 2024</small><h3>Event Staff – Photography</h3><p>Alamiras Graphic Design.</p></div><div><small>2022 — 2024</small><h3>TVL-CSS / Technical Drafting</h3><p>GVBINHS – SHS.</p></div>
+      </div></div>
+    <div class="glass rv"><h3 style="margin-bottom:10px">Training & Highlights</h3>
+      <ul class="ach"><li>Computer systems servicing: hardware setup, troubleshooting, maintenance</li><li>Technical drafting with a focus on precision and design interpretation</li><li>Hands-on event operations and creative documentation</li><li>Integrating technical learning with graphic design</li><li>References available upon request</li></ul></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="rv"><span class="tag">Contact</span><h2>Let’s work together</h2><p class="sub">Have a project in mind? Send a message or reach me directly.</p></div>
+  <div class="two">
+    <form class="glass rv" id="cf">
+      <input id="n" placeholder="Your name" required>
+      <input id="e" type="email" placeholder="Your email" required>
+      <textarea id="m" placeholder="Your message" required></textarea>
+      <button class="btn f" type="submit">Send Message</button>
+      <div id="ok"></div>
+    </form>
+    <div class="glass rv"><h3>Find me online</h3><p style="color:var(--m);margin-top:8px">+63 993 350 9619<br>mrkjsph224@gmail.com</p>
+      <div class="soc"><a class="btn" href="#" data-toast="Add your GitHub link">GitHub</a><a class="btn" href="#" data-toast="Add your LinkedIn link">LinkedIn</a><a class="btn" href="https://www.facebook.com/share/1PvMxLFbMZ/" target="_blank" rel="noopener">Facebook</a><a class="btn" href="mailto:mrkjsph224@gmail.com">Email</a></div></div>
+  </div>
+</section>
+
+<footer>
+  <div>© 2026 Mark Joseph M. Belen. All rights reserved.</div>
+  <nav><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certs">Certifications</a><a href="#resume">Resume</a><a href="#contact">Contact</a></nav>
+  <div><a href="#" data-toast="Add your GitHub link">GitHub</a> · <a href="#" data-toast="Add your LinkedIn link">LinkedIn</a> · <a href="https://www.facebook.com/share/1PvMxLFbMZ/" target="_blank" rel="noopener">Facebook</a> · <a href="mailto:mrkjsph224@gmail.com">Email</a></div>
+</footer>
+
+<template id="cvt"><div class="cv">
+  <header>
+    <img src="images/resume-photo.jpg" alt="">
+    <div class="hd">
+      <h1>Mark Joseph M. Belen</h1>
+      <p class="role">Computer Science Student · Graphic Designer</p>
+      <ul class="ct">
+        <li>+63 993 350 9619</li>
+        <li><a href="mailto:mrkjsph224@gmail.com">mrkjsph224@gmail.com</a></li>
+        <li><a href="https://www.facebook.com/share/1PvMxLFbMZ/">facebook.com/share/1PvMxLFbMZ</a></li>
+      </ul>
+    </div>
+  </header>
+  <div class="sc"><h2>Profile</h2>
+    <p>Second-year Computer Science student with a passion for graphic design. I work where technology meets creativity, bringing problem-solving skills and visual thinking to every project.</p></div>
+  <div class="sc"><h2>Education</h2>
+    <div class="it"><div class="d">2025 – Present</div><div><h3>BS Computer Science</h3><span class="o">AISAT College</span>
+      <p>Building foundations in programming, algorithms and problem-solving, and applying them to graphic design work.</p></div></div>
+    <div class="it"><div class="d">2022 – 2024</div><div><h3>TVL-CSS / Technical Drafting</h3><span class="o">GVBINHS – Senior High School</span>
+      <p>Trained in computer systems servicing (hardware setup, troubleshooting, maintenance) and technical drafting with a focus on precision and design interpretation.</p></div></div>
+  </div>
+  <div class="sc"><h2>Experience</h2>
+    <div class="it"><div class="d">2023 – 2024</div><div><h3>Event Staff – Photography</h3><span class="o">Alamiras Graphic Design</span>
+      <p>Organized and managed photography sessions, supported photographers with equipment setup and crowd coordination, and kept event workflow smooth.</p></div></div>
+  </div>
+  <div class="sc"><h2>Skills</h2>
+    <div class="skl">
+      <div><h3>Graphic Design</h3><p>Visual design &amp; layout · Creative documentation</p></div>
+      <div><h3>Programming</h3><p>Fundamentals · Algorithms &amp; problem-solving</p></div>
+      <div><h3>Computer Proficient</h3><p>Hardware setup &amp; servicing · Troubleshooting · Technical drafting</p></div>
+      <div><h3>Collaboration</h3><p>Teamwork &amp; coordination · Clear communication</p></div>
+    </div></div>
+  <div class="sc"><h2>Reference</h2>
+    <p><b>Joaquin Mikko Daywan</b> · +63 962 639 6191</p></div>
+</div>
+</template>
+<div id="cvlb"><button id="cvx" aria-label="Close">✕</button><div id="cvhost"></div><div class="bar"><a class="btn s cvdl" href="#" download="Mark-Joseph-Belen-Resume.pdf" style="color:#fff;border-color:#fff;background:rgba(0,0,0,.6)">Download PDF</a></div></div>
+<button id="top" aria-label="Scroll to top">↑</button>
+<div id="modal"><div class="glass"><h3 id="mt"></h3><p id="mp"></p><div class="stack" id="ms" style="margin-bottom:20px"></div><button class="btn f" id="mc">Close</button></div></div>
+<div id="lb"><button id="lbx" aria-label="Close">✕</button><img id="lbi" alt=""><div id="lbc">Mark Joseph M. Belen — Resume · <a id="lbd" download="Mark-Joseph-Belen-Resume.pdf" style="color:#fff">Download</a></div></div>
+<div id="toast" style="position:fixed;left:50%;bottom:90px;transform:translateX(-50%) translateY(20px);background:var(--fg);color:var(--bg);padding:10px 22px;border-radius:99px;font-size:14px;opacity:0;transition:.4s;z-index:95;pointer-events:none"></div>
+
+<script src="script.js"></script>
+<script src="certs.js"></script>
+</body>
+</html>
